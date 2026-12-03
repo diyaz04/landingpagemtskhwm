@@ -303,3 +303,71 @@ details p { padding-bottom: 22px; color: var(--tinta-2); }
   .babak p:last-child { background: #01185a; box-shadow: 0 0 0 14px #01185a; border-radius: 4px; }
 }
 .biaya-tanya { margin-top: 12px; }
+
+/* Pengawalan: lingkaran penjaga */
+.kawal { position: relative; overflow: hidden; isolation: isolate; color: #fff; background: linear-gradient(200deg, #0135b8, #0356d9 48%, #0373f8); padding: clamp(72px, 9vw, 120px) 0; }
+.kawal-malam { position: absolute; inset: 0; z-index: -1; background: linear-gradient(#020b33, #012384 85%, #0138ba); opacity: 0; transition: opacity 1s; }
+.kawal.asrama .kawal-malam { opacity: 1; }
+.kawal-malam .bintang { inset: 0; }
+.kawal-isi { display: grid; gap: 34px; }
+.kawal-kepala { display: grid; gap: 12px; align-content: end; }
+.kawal-kepala h2 { font-size: clamp(2rem, 4vw, 3.1rem); }
+.kawal-sub { font-family: var(--judul); font-weight: 700; font-size: clamp(1.15rem, 2vw, 1.5rem); color: #cfe4ff; line-height: 1.3; }
+.kawal-kepala p:last-child { font-size: 1.1rem; margin-top: 4px; }
+.cincin { position: relative; width: min(540px, 100%); aspect-ratio: 1; margin-inline: auto; }
+.cincin > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.cincin circle { fill: none; }
+.cincin-jalur { stroke: #ffffff4d; stroke-width: .7; }
+.cincin-cahaya { stroke: var(--kuning); stroke-width: 1.1; stroke-linecap: round; stroke-dasharray: 50 50; transform: rotate(180deg); transform-origin: 50% 50%; transition: transform 1.1s cubic-bezier(.5, 0, .2, 1); }
+.kawal.asrama .cincin-cahaya { transform: rotate(360deg); }
+.tali { stroke: #fff; stroke-width: .45; stroke-dasharray: 1.6 1.6; opacity: 0; transition: opacity .6s; }
+.tali.nyala { opacity: .75; animation: alir 1.4s linear infinite; }
+.tali.dipilih { opacity: 1; stroke: var(--kuning); stroke-width: 1; }
+@keyframes alir { to { stroke-dashoffset: 3.2; } }
+.orbit { position: absolute; inset: 0; transform: rotate(18deg); transition: transform 1.1s cubic-bezier(.5, 0, .2, 1); pointer-events: none; }
+.kawal.asrama .orbit { transform: rotate(162deg); }
+.orbit i { position: absolute; left: 50%; top: 0; width: 10%; aspect-ratio: 1; margin-left: -5%; border-radius: 50%; background: var(--kuning); box-shadow: 0 0 46px 12px #ffd83d73; transition: background .8s, box-shadow .8s; }
+.kawal.asrama .orbit i { background: #fbf3d0; box-shadow: inset 12px 8px 0 #d9d2b4, 0 0 40px 8px #fbf3d04d; }
+.cincin-anak { position: absolute; left: 50%; top: 50%; width: 27%; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; overflow: hidden; background: var(--kuning); display: grid; place-items: end center; }
+.cincin-anak svg { width: 82%; display: block; }
+.penjaga { position: absolute; translate: -50% -50%; display: grid; justify-items: center; gap: 5px; padding: 0; border: 0; background: none; color: #fff; font-weight: 700; font-size: clamp(.82rem, 1.5vw, 1rem); line-height: 1.15; white-space: nowrap; transition: opacity .6s; }
+.penjaga b { padding: 3px 9px; border-radius: 8px; background: #01185a; }
+.penjaga span { display: grid; place-items: center; width: clamp(60px, 9vw, 92px); aspect-ratio: 1; border-radius: 50% 50% 14px 14px; border: 2px solid #ffffff80; background: #0135b8; transition: background .6s, color .6s, transform .4s, border-color .6s; }
+.penjaga svg { width: 52%; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.penjaga.nyala span { background: #fff; color: #0135b8; border-color: #fff; transform: scale(1.06); }
+.penjaga[aria-pressed=true] span { background: var(--kuning); border-color: var(--kuning); color: #0a1f52; transform: scale(1.16); }
+.penjaga:disabled { cursor: default; opacity: .6; }
+.saklar { display: flex; width: fit-content; max-width: 100%; padding: 5px; gap: 4px; border-radius: 16px; background: #01185a; box-shadow: 0 0 0 1.5px #ffffff59; }
+.saklar button { display: inline-flex; align-items: center; gap: 9px; min-height: 50px; padding: 8px 20px; border: 0; border-radius: 12px; background: none; color: #fff; font-weight: 700; transition: background .3s, color .3s; }
+.saklar button svg { width: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.saklar button[aria-selected=true] { background: var(--kuning); color: #2b2300; }
+.kawal-peran { display: grid; gap: 14px; align-content: start; }
+.kawal-peran dl > div { padding: 15px 0; border-bottom: 1.5px solid #ffffff4d; transition: opacity .3s; }
+.kawal-peran dl > div:last-child { border-bottom: 0; }
+.kawal-peran .redup { opacity: .65; }
+.kawal-peran .dipilih dt { color: var(--kuning); }
+.kawal-peran dt { font-family: var(--judul); font-weight: 700; font-size: 1.4rem; line-height: 1.2; }
+.kawal-peran dd { font-size: 1.06rem; margin-top: 3px; max-width: 46ch; }
+@media (min-width: 940px) {
+  .kawal-isi { grid-template-columns: 1fr minmax(0, 540px); column-gap: 64px; grid-template-rows: auto 1fr; }
+  .cincin { grid-column: 2; grid-row: 1 / 3; align-self: center; }
+  .kawal-peran { min-height: 385px; }
+}
+@media (max-width: 480px) { .saklar { width: 100%; } .saklar button { flex: 1; justify-content: center; padding-inline: 6px; } }
+
+/* Gelombang yang menjadi tenang */
+.tenang { background: #fff; padding: clamp(64px, 8vw, 110px) 0; }
+.tenang-judul { font-size: clamp(1.7rem, 3.6vw, 2.7rem); max-width: 20em; }
+.gelombang { --g: 1; margin: 26px 0 18px; height: clamp(110px, 15vw, 180px); }
+.gelombang svg { display: block; width: 100%; height: 100%; clip-path: inset(0 calc((1 - var(--g)) * 100%) 0 0); }
+.gelombang path { stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.tenang-alur { list-style: none; display: grid; gap: 26px; counter-reset: a; }
+.tenang-alur li { counter-increment: a; }
+.tenang-alur h4 { margin: 0 0 4px; font-family: var(--judul); font-size: 1.45rem; line-height: 1.2; }
+.tenang-alur h4::before { content: counter(a) '. '; color: var(--biru-terang); }
+.tenang-alur p { color: var(--tinta-2); font-size: 1.05rem; max-width: 34ch; }
+.janji { margin: clamp(52px, 7vw, 84px) 0 0; font-family: var(--judul); font-weight: 700; font-size: clamp(1.7rem, 4.2vw, 3.1rem); line-height: 1.2; text-wrap: balance; color: var(--biru-tua); }
+.tenang-akhir { margin-top: 34px; display: grid; gap: 24px; justify-items: start; }
+.tenang-akhir details { width: 100%; border-top: 1.5px solid var(--garis); }
+.tenang-akhir details p { max-width: 75ch; }
+@media (min-width: 760px) { .tenang-alur { grid-template-columns: repeat(3, 1fr); gap: 40px; } }

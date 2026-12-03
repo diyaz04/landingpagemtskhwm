@@ -4,6 +4,7 @@ import { idYoutube, Nanti, PENGAJAK, Siluet, Tombol, Video } from './bersama';
 import Sehari from './Sehari';
 import Kelas from './Kelas';
 import Cerita from './Cerita';
+import Pengawalan from './Pengawalan';
 
 const Brosur = lazy(() => import('./Brosur'));
 const ada = (d: [string, string][]) => DRAF || d.some(([, v]) => v);
@@ -88,6 +89,8 @@ export default function Beranda() {
             </div>
           </div>
         </section>
+
+        <Pengawalan />
 
         <Kelas />
 
