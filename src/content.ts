@@ -122,7 +122,7 @@ export const LANGKAH: [string, string][] = [
   ['Tes klasifikasi dan daftar ulang', 'Daftar ulang dilakukan langsung di madrasah.'],
 ];
 // Sumber: brosur PMBM 2027/2028.
-// Rapat orang tua dikonfirmasi 10–15 Juli; teks di PDF brosur masih 5–10 Juli.
+// Rapat orang tua 10–15 Juli, sama dengan brosur (diperbarui 3 Desember 2026).
 export const JADWAL: [string, string][] = [['Pendaftaran', '11 Januari – 10 Juli 2027'], ['Tes klasifikasi', '5–10 Juli 2027'], ['Rapat orang tua', '10–15 Juli 2027']];
 export const BIAYA: [string, string][] = [['Waktu pembayaran', 'Saat daftar ulang'], ['Daftar ulang', ''], ['Bulanan', '']];
 // Sumber: pmbm.mtskhawahabmuhsin.sch.id
