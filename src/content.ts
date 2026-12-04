@@ -47,14 +47,40 @@ export const TANYA = [
   },
 ];
 
-// CEK: urutan & nama kegiatan. Jam belum ditulis sebelum ada jadwal resmi.
-export const SEHARI = [
-  { waktu: 'Subuh', judul: 'Bangun dan salat bersama', isi: 'Hari dibuka dengan salat berjamaah, lalu tadarus Al-Qur’an bersama teman-teman.' },
-  { waktu: 'Pagi', judul: 'Berangkat ke madrasah', isi: 'Belajar lewat langkah kecil: satu ayat, satu kosakata Arab, dan satu kosakata Inggris setiap hari.' },
-  { waktu: 'Siang', judul: 'Belajar di kelas peminatan', isi: 'Anak belajar bersama teman yang punya minat sama, dengan guru yang tahu kemampuannya.' },
-  { waktu: 'Sore', judul: 'Waktunya ekskul', isi: 'Olahraga, seni, atau organisasi. Tidak perlu jago dulu untuk ikut.' },
-  { waktu: 'Magrib', judul: 'Mengaji kitab', isi: 'Kelas mengaji dibagi menurut kemampuan. Yang baru mulai, belajar dari dasar.' },
-  { waktu: 'Malam', judul: 'Menghafal, lalu istirahat', isi: 'Hafalan diulang bersama di asrama. Setelah itu tidur, besok mulai lagi.' },
+// Jadwal per hari dari madrasah (4 Desember 2026). Jam belum ditulis karena belum ada.
+// hari: 0 = Senin sampai 6 = Minggu. Tiap waktu harus mencakup ketujuh hari.
+export const HARI: { nama: string; ikon: 'bendera' | 'duha' | 'bola' | 'bicara' | 'rumah'; khas: string }[] = [
+  { nama: 'Senin', ikon: 'bendera', khas: 'upacara bendera' },
+  { nama: 'Selasa', ikon: 'duha', khas: 'salat Dhuha dan doa bersama' },
+  { nama: 'Rabu', ikon: 'duha', khas: 'salat Dhuha dan doa bersama' },
+  { nama: 'Kamis', ikon: 'bola', khas: 'salat Dhuha, lalu ekskul sepulang sekolah' },
+  { nama: 'Jumat', ikon: 'bola', khas: 'salat Dhuha, lalu ekskul sepulang sekolah' },
+  { nama: 'Sabtu', ikon: 'bicara', khas: 'konseling dan penguatan nilai keagamaan' },
+  { nama: 'Minggu', ikon: 'rumah', khas: 'kebersihan dan olahraga di pesantren' },
+];
+const LANGKAH_KECIL = 'Belajar lewat langkah kecil: satu ayat, satu kosakata Arab, dan satu kosakata Inggris setiap hari.';
+const ASAR = 'Istirahat, bersiap salat Asar berjamaah, lalu berangkat ke kelas pengajian sore.';
+export const SEHARI: { waktu: string; pilihan: { hari: number[]; kapan: string; judul: string; isi: string; tambah?: string[] }[] }[] = [
+  { waktu: 'Subuh', pilihan: [
+    { hari: [0, 1, 2, 3, 4, 5, 6], kapan: 'Setiap hari', judul: 'Bangun dan salat bersama', isi: 'Hari dibuka dengan salat berjamaah, lalu tadarus Al-Qur’an bersama teman-teman. Setelah itu, berangkat ke kelas pengajian subuh.' },
+  ] },
+  { waktu: 'Pagi', pilihan: [
+    { hari: [0], kapan: 'Senin', judul: 'Berangkat ke madrasah', isi: LANGKAH_KECIL, tambah: ['Upacara bendera'] },
+    { hari: [1, 2, 3, 4], kapan: 'Selasa sampai Jumat', judul: 'Berangkat ke madrasah', isi: LANGKAH_KECIL, tambah: ['Pembiasaan salat Dhuha', 'Membaca Al-Qur’an', 'Asmaul Husna dan doa bersama'] },
+    { hari: [5], kapan: 'Sabtu', judul: 'Berangkat ke madrasah', isi: LANGKAH_KECIL, tambah: ['Pengarahan konseling', 'Penguatan nilai-nilai keagamaan'] },
+    { hari: [6], kapan: 'Minggu', judul: 'Kegiatan pesantren', isi: 'Pagi hari diisi dengan kegiatan bersama di pesantren.', tambah: ['Kebersihan', 'Olahraga'] },
+  ] },
+  { waktu: 'Siang', pilihan: [
+    { hari: [0, 1, 2, 3, 4, 5], kapan: 'Senin sampai Sabtu', judul: 'Belajar di kelas peminatan', isi: 'Anak belajar bersama teman yang punya minat sama, dengan guru yang tahu kemampuannya.' },
+    { hari: [6], kapan: 'Minggu', judul: 'Kegiatan pesantren', isi: 'Siang hari, anak mengikuti kegiatan di pesantren.' },
+  ] },
+  { waktu: 'Sore', pilihan: [
+    { hari: [0, 1, 2, 5, 6], kapan: 'Setiap hari', judul: 'Istirahat dan bersiap salat Asar', isi: ASAR },
+    { hari: [3, 4], kapan: 'Kamis dan Jumat', judul: 'Ekskul, lalu bersiap salat Asar', isi: ASAR, tambah: ['Ekstrakurikuler sepulang sekolah'] },
+  ] },
+  { waktu: 'Malam', pilihan: [
+    { hari: [0, 1, 2, 3, 4, 5, 6], kapan: 'Setiap hari', judul: 'Mengaji kitab', isi: 'Kelas mengaji dibagi menurut kemampuan. Yang baru mulai, belajar dari dasar.' },
+  ] },
 ];
 
 // Sumber: brosur Pesantren Sukahideng 2025/2026. Dikonfirmasi berlaku sama di ketiga pesantren (Des 2026).
