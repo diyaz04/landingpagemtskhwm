@@ -82,6 +82,7 @@ export default function Cerita() {
             {HAFIDZ.map((h) => (
               <li key={h.nama}>
                 <div className="hafidz-nama">
+                  <span className="hafidz-foto" aria-hidden="true">{h.foto ? <img src={h.foto} alt="" width="120" height="120" loading="lazy" decoding="async" /> : inisial(h.nama)}</span>
                   <b>{h.nama}</b>
                   <span><strong>{h.juz.length}</strong> juz</span>
                   <small>Juz {h.juz.join(', ')}</small>

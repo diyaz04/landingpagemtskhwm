@@ -142,22 +142,23 @@ export const CERITA: { judul: string; sub: string; pembuka: string; murid: { nam
   sub: 'Kisah lima santri, dari bacaan yang terbata hingga fasih.',
   pembuka: 'Tidak ada yang datang ke sini dengan bacaan yang sempurna. Mereka memulai dari huruf yang tertukar dan napas yang pendek. Lalu guru menemani dengan sabar, satu ayat demi satu ayat, sampai bacaan mereka bersinar.',
   murid: [
-    { nama: 'Khaila Almira', foto: '', dulu: 'Huruf-huruf masih sering tertukar di lidahnya. Panjang-pendek bacaannya belum terjaga, ia kerap berhenti di tempat yang keliru, dan hukum tajwid masih terasa asing.', lalu: 'Gurunya tidak tergesa. Latihan disusun setahap demi setahap, dengan kesabaran yang tidak pernah habis.', kini: 'Kini bacaannya jelas, tertata, dan fasih.', ilmu: ['Makharijul huruf', 'Panjang-pendek', 'Waqaf dan washal', 'Hukum tajwid'] },
-    { nama: 'Syifa Hamda', foto: '', dulu: 'Syifa membaca seolah sedang dikejar waktu. Karena terburu-buru, mad, dengung ikhfa, serta waqaf dan washalnya sering kurang tepat.', lalu: 'Gurunya membuatkan latihan khusus untuknya, agar ia belajar membaca dengan lebih pelan dan tertata.', kini: 'Kini bacaannya tenang, indah, dan penuh percaya diri.', ilmu: ['Mad', 'Dengung ikhfa', 'Waqaf dan washal'] },
-    { nama: 'Nugi M. Fasya', foto: '', dulu: 'Napasnya sering habis di tengah ayat. Panjang-pendek, ikhfa, dan waqaf-washalnya pun ikut goyah.', lalu: 'Hari demi hari, ia rutin berlatih olah napas dan tajwid.', kini: 'Kini ia membaca dengan lancar dan mantap.', ilmu: ['Olah napas', 'Panjang-pendek', 'Ikhfa', 'Waqaf dan washal'] },
-    { nama: 'M. Zainudin', foto: '', lencana: 'Wisuda Tahfidzul Qur’an', dulu: 'Zainudin memulai dari titik paling awal: napas belum terlatih, ghunnah belum sempurna, waqaf-washal sering keliru, dan makhraj belum tepat.', lalu: 'Gurunya melihat sesuatu yang belum ia sadari sendiri: minatnya pada hafalan. Ia pun diarahkan ke program tahfidz.', kini: 'Kini ia berhasil mengikuti Wisuda Tahfidzul Qur’an.', ilmu: ['Olah napas', 'Ghunnah', 'Waqaf dan washal', 'Makhraj', 'Hafalan'] },
-    { nama: 'Syabil Al Farel', foto: '', dulu: 'Makhrajnya belum tepat, napasnya pendek, dan tajwid maupun mad belum ia pahami.', lalu: 'Ia tidak dipaksa berlari. Ia belajar langkah demi langkah, sesuai kemampuannya.', kini: 'Kini ia membaca Al-Qur’an dengan lancar dan bertajwid.', ilmu: ['Makhraj', 'Olah napas', 'Tajwid', 'Mad'] },
+    { nama: 'Khaila Almira', foto: '/foto/santri/khaila.webp', dulu: 'Huruf-huruf masih sering tertukar di lidahnya. Panjang-pendek bacaannya belum terjaga, ia kerap berhenti di tempat yang keliru, dan hukum tajwid masih terasa asing.', lalu: 'Gurunya tidak tergesa. Latihan disusun setahap demi setahap, dengan kesabaran yang tidak pernah habis.', kini: 'Kini bacaannya jelas, tertata, dan fasih.', ilmu: ['Makharijul huruf', 'Panjang-pendek', 'Waqaf dan washal', 'Hukum tajwid'] },
+    { nama: 'Syifa Hamda', foto: '/foto/santri/syifa.webp', dulu: 'Syifa membaca seolah sedang dikejar waktu. Karena terburu-buru, mad, dengung ikhfa, serta waqaf dan washalnya sering kurang tepat.', lalu: 'Gurunya membuatkan latihan khusus untuknya, agar ia belajar membaca dengan lebih pelan dan tertata.', kini: 'Kini bacaannya tenang, indah, dan penuh percaya diri.', ilmu: ['Mad', 'Dengung ikhfa', 'Waqaf dan washal'] },
+    { nama: 'Nugi M. Fasya', foto: '/foto/santri/nugi.webp', dulu: 'Napasnya sering habis di tengah ayat. Panjang-pendek, ikhfa, dan waqaf-washalnya pun ikut goyah.', lalu: 'Hari demi hari, ia rutin berlatih olah napas dan tajwid.', kini: 'Kini ia membaca dengan lancar dan mantap.', ilmu: ['Olah napas', 'Panjang-pendek', 'Ikhfa', 'Waqaf dan washal'] },
+    { nama: 'M. Zainudin', foto: '/foto/santri/zainudin.webp', lencana: 'Wisuda Tahfidzul Qur’an', dulu: 'Zainudin memulai dari titik paling awal: napas belum terlatih, ghunnah belum sempurna, waqaf-washal sering keliru, dan makhraj belum tepat.', lalu: 'Gurunya melihat sesuatu yang belum ia sadari sendiri: minatnya pada hafalan. Ia pun diarahkan ke program tahfidz.', kini: 'Kini ia berhasil mengikuti Wisuda Tahfidzul Qur’an.', ilmu: ['Olah napas', 'Ghunnah', 'Waqaf dan washal', 'Makhraj', 'Hafalan'] },
+    { nama: 'Syabil Al Farel', foto: '/foto/santri/syabil.webp', dulu: 'Makhrajnya belum tepat, napasnya pendek, dan tajwid maupun mad belum ia pahami.', lalu: 'Ia tidak dipaksa berlari. Ia belajar langkah demi langkah, sesuai kemampuannya.', kini: 'Kini ia membaca Al-Qur’an dengan lancar dan bertajwid.', ilmu: ['Makhraj', 'Olah napas', 'Tajwid', 'Mad'] },
   ],
   penutup: 'Mereka tidak datang ke sini sudah fasih. Mereka datang, lalu ditemani. Anak Anda pun bisa memulai ayat pertamanya di sini.',
 };
 
 // Hafidz yang masih aktif sebagai siswa (Desember 2026). Urutan juz = urutan hafalan.
-export const HAFIDZ: { nama: string; juz: number[] }[] = [
-  { nama: 'Ali Syariati Permana', juz: [30, 29, 28, 27, 1, 2] },
+// Foto hafidz: simpan di public/foto/hafidz/ lalu isi "foto". Kosong = lingkaran berisi inisial.
+export const HAFIDZ: { nama: string; foto?: string; juz: number[] }[] = [
+  { nama: 'Ali Syariati Permana', foto: '/foto/hafidz/ali.webp', juz: [30, 29, 28, 27, 1, 2] },
   { nama: 'Raisha Nahlatul Fatihah', juz: [30, 29, 28, 27, 26, 25] },
   { nama: 'Mumtaz Azka Khiyari', juz: [30, 29, 28, 27, 26] },
   { nama: 'Dinda Salma Salsabila', juz: [30, 29, 28, 27] },
-  { nama: 'Liyana Zahiroh', juz: [30, 29, 28, 1] },
+  { nama: 'Liyana Zahiroh', foto: '/foto/hafidz/liyana.webp', juz: [30, 29, 28, 1] },
 ];
 
 export const TESTIMONI: { isi: string; dari: string }[] = [];

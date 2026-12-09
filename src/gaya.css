@@ -380,7 +380,9 @@ details p { padding-bottom: 22px; color: var(--tinta-2); }
 .hafidz header p:last-child { color: #dbe5ff; }
 .hafidz ol { list-style: none; display: grid; }
 .hafidz li { display: grid; gap: 12px 32px; padding: 20px 0; border-top: 1.5px solid #ffffff21; }
-.hafidz-nama { display: grid; grid-template-columns: 1fr auto; gap: 0 16px; align-items: baseline; }
+.hafidz-nama { display: grid; grid-template-columns: auto 1fr auto; gap: 0 14px; align-items: center; }
+.hafidz-foto { grid-row: span 2; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; overflow: hidden; background: radial-gradient(circle at 50% 30%, #0373f8, #0138ba 70%); box-shadow: 0 0 0 2px #01185a, 0 0 0 4px var(--kuning); font-family: var(--judul); font-weight: 700; font-size: 1.2rem; color: #fff; }
+.hafidz-foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .hafidz-nama b { font-size: 1.12rem; line-height: 1.35; }
 .hafidz-nama span { grid-row: span 2; font-weight: 700; color: #dbe5ff; white-space: nowrap; }
 .hafidz-nama strong { font-family: var(--judul); font-size: 2.2rem; line-height: 1; color: var(--kuning); }
