@@ -98,20 +98,20 @@ export const PENGAWALAN: { judul: string; subjudul: string; pembuka: string; pen
   subjudul: '(Bullying) Berbasis Madrasah–Pesantren',
   pembuka: 'Pengawasan 24 jam yang humanis, preventif, dan berlandaskan akhlak mulia. Saat anak pindah dari kelas ke asrama, penjaganya berganti peran, tetapi lingkarannya tidak terputus.',
   penjaga: [
-    { id: 'bk', nama: 'Guru BK', madrasah: 'Bersama wali kelas, menyediakan ruang konsultasi yang aman dan rahasia.', asrama: 'Menindaklanjuti laporan dari asrama bersama pembina.' },
+    { id: 'bk', nama: 'Guru BK', madrasah: 'Bersama wali kelas, menyediakan ruang konsultasi yang aman dan rahasia.', asrama: 'Menindaklanjuti laporan dari asrama bersama pengurus.' },
     { id: 'wali', nama: 'Wali kelas', madrasah: 'Bersama guru BK, memantau perkembangan karakter dan relasi sosial harian murid.', asrama: '' },
     { id: 'kesiswaan', nama: 'Kesiswaan', madrasah: 'Menegakkan tata tertib dan membina disiplin secara edukatif.', asrama: '' },
     { id: 'santri', nama: 'Dewan Santri', madrasah: '', asrama: 'Menjadi teladan sebaya, mendampingi keseharian santri, dan mendeteksi dini gesekan kecil di kamar atau kegiatan asrama.' },
-    { id: 'pembina', nama: 'Pembina', madrasah: '', asrama: 'Menindaklanjuti laporan Dewan Santri bersama guru BK.' },
+    { id: 'pembina', nama: 'Pengurus', madrasah: '', asrama: 'Menindaklanjuti laporan Dewan Santri bersama guru BK.' },
   ],
   alurJudul: 'Gesekan kecil ditangani sebelum menjadi besar',
   alur: [
     ['Terdeteksi', 'Dewan Santri mengenali gesekan kecil di kamar atau kegiatan asrama.'],
-    ['Diteruskan', 'Kejadian itu segera disampaikan kepada pembina dan guru BK.'],
-    ['Ditindaklanjuti', 'Pembina dan guru BK menanganinya bersama.'],
+    ['Diteruskan', 'Kejadian itu segera disampaikan kepada pengurus dan guru BK.'],
+    ['Ditindaklanjuti', 'Pengurus dan guru BK menanganinya bersama.'],
   ],
   janji: 'Putra-putri Anda akan tumbuh dalam lingkungan yang terlindungi, saling menghargai, dan kondusif untuk berprestasi.',
-  lengkap: 'MTs KH. A. Wahab Muhsin menerapkan sistem pencegahan dan penanganan perundungan (bullying) yang terpadu antara lingkungan madrasah dan pesantren melalui kolaborasi aktif guru Bimbingan Konseling (BK), wali kelas, bagian kesiswaan, serta pengurus Dewan Santri saat berada di asrama. Di lingkungan madrasah, wali kelas dan guru BK memantau perkembangan karakter serta relasi sosial harian murid dan menyediakan ruang konsultasi yang aman dan rahasia, sementara bagian kesiswaan menegakkan tata tertib dan pembinaan disiplin secara edukatif; ketika memasuki kehidupan asrama, peran tersebut bersinergi langsung dengan pengurus Dewan Santri yang menjadi teladan sebaya, mendampingi keseharian santri, serta menjadi garda terdepan dalam mendeteksi dini gesekan kecil di kamar atau kegiatan asrama untuk segera diteruskan dan ditindaklanjuti bersama pembina dan guru BK. Melalui keterpaduan pengawasan 24 jam yang humanis, preventif, dan berlandaskan nilai akhlak mulia ini, kami meyakinkan Bapak/Ibu orang tua/wali bahwa putra-putri Anda akan tumbuh dalam lingkungan yang terlindungi, saling menghargai, dan kondusif untuk berprestasi di MTs KH. A. Wahab Muhsin.',
+  lengkap: 'MTs KH. A. Wahab Muhsin menerapkan sistem pencegahan dan penanganan perundungan (bullying) yang terpadu antara lingkungan madrasah dan pesantren melalui kolaborasi aktif guru Bimbingan Konseling (BK), wali kelas, bagian kesiswaan, serta pengurus Dewan Santri saat berada di asrama. Di lingkungan madrasah, wali kelas dan guru BK memantau perkembangan karakter serta relasi sosial harian murid dan menyediakan ruang konsultasi yang aman dan rahasia, sementara bagian kesiswaan menegakkan tata tertib dan pembinaan disiplin secara edukatif; ketika memasuki kehidupan asrama, peran tersebut bersinergi langsung dengan pengurus Dewan Santri yang menjadi teladan sebaya, mendampingi keseharian santri, serta menjadi garda terdepan dalam mendeteksi dini gesekan kecil di kamar atau kegiatan asrama untuk segera diteruskan dan ditindaklanjuti bersama pengurus dan guru BK. Melalui keterpaduan pengawasan 24 jam yang humanis, preventif, dan berlandaskan nilai akhlak mulia ini, kami meyakinkan Bapak/Ibu orang tua/wali bahwa putra-putri Anda akan tumbuh dalam lingkungan yang terlindungi, saling menghargai, dan kondusif untuk berprestasi di MTs KH. A. Wahab Muhsin.',
 };
 
 export type KelasId = 'tahfidz' | 'arab' | 'inggris' | 'agama' | 'olimpiade';
@@ -155,9 +155,9 @@ export const CERITA: { judul: string; sub: string; pembuka: string; murid: { nam
 // Foto hafidz: simpan di public/foto/hafidz/ lalu isi "foto". Kosong = lingkaran berisi inisial.
 export const HAFIDZ: { nama: string; foto?: string; juz: number[] }[] = [
   { nama: 'Ali Syariati Permana', foto: '/foto/hafidz/ali.webp', juz: [30, 29, 28, 27, 1, 2] },
-  { nama: 'Raisha Nahlatul Fatihah', juz: [30, 29, 28, 27, 26, 25] },
-  { nama: 'Mumtaz Azka Khiyari', juz: [30, 29, 28, 27, 26] },
-  { nama: 'Dinda Salma Salsabila', juz: [30, 29, 28, 27] },
+  { nama: 'Raisha Nahlatul Fatihah', foto: '/foto/hafidz/raisha.webp', juz: [30, 29, 28, 27, 26, 25] },
+  { nama: 'Mumtaz Azka Khiyari', foto: '/foto/hafidz/mumtaz.webp', juz: [30, 29, 28, 27, 26] },
+  { nama: 'Dinda Salma Salsabila', foto: '/foto/hafidz/dinda.webp', juz: [30, 29, 28, 27] },
   { nama: 'Liyana Zahiroh', foto: '/foto/hafidz/liyana.webp', juz: [30, 29, 28, 1] },
 ];
 
